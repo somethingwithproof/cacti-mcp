@@ -96,7 +96,7 @@ uv run --locked cacti-mcp
 
 ### Ìsọdèdè
 
-Ìrànlọ́wọ́ ìlà-àṣẹ àti àwọn ìfiránṣẹ́ àṣìṣe aláṣepọ̀ wà ní èdè agbègbè 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) láìsí àfikún ìgbẹ́kẹ̀lé kankan. Ìyànjú èdè agbègbè ń ṣàyẹ̀wò `--lang`, lẹ́yìn náà `LC_ALL`, `LC_MESSAGES`, àti `LANG`, ó sì ń padà sí `en` (`C`/`POSIX` àti àwọn àmì àìmọ̀ náà tún ń yanjú sí `en`). Àwọn orúkọ irinṣẹ́ MCP, àwọn ètò, àti àwọn ẹrù-ìṣiṣẹ́ JSON tó ṣàṣeyọrí kò ní yípadà; àwọn ìfiránṣẹ́ àṣìṣe aláṣepọ̀ tí a dá padà pẹ̀lú `is_error=True` ń tẹ̀lé èdè agbègbè tó ń ṣiṣẹ́.
+Ìrànlọ́wọ́ ìlà-àṣẹ àti àwọn ìfiránṣẹ́ àṣìṣe aláṣepọ̀ wà ní èdè agbègbè 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) láìsí àfikún ìgbẹ́kẹ̀lé kankan. Ìyànjú èdè agbègbè ń ṣàyẹ̀wò `--lang`, lẹ́yìn náà `LC_ALL`, `LC_MESSAGES`, àti `LANG`, ó sì ń padà sí `en` (`C`/`POSIX` àti àwọn àmì àìmọ̀ náà tún ń yanjú sí `en`). Àwọn orúkọ irinṣẹ́ MCP, àwọn ètò, àti àwọn ẹrù-ìṣiṣẹ́ JSON tó ṣàṣeyọrí kò ní yípadà; àwọn ìfiránṣẹ́ àṣìṣe aláṣepọ̀ tí a dá padà pẹ̀lú `is_error=True` ń tẹ̀lé èdè agbègbè tó ń ṣiṣẹ́.
 
 Ìlànà náà ń retí àwọn ìfiránṣẹ́ MCP lórí stdin. Oníbàárà MCP ló sábà máa ń ṣí i.
 Fún àwọn oníbàárà tó ń gba ọ̀nà ìṣètò `mcpServers` tó wọ́pọ̀:

@@ -138,7 +138,7 @@ perintah akan keluar dengan galat penggunaan.
 
 ### Pelokalan
 
-Bantuan CLI dan pesan galat adaptor tersedia dalam 45 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) tanpa dependensi tambahan. Resolusi lokal
+Bantuan CLI dan pesan galat adaptor tersedia dalam 48 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) tanpa dependensi tambahan. Resolusi lokal
 memeriksa `--lang`, lalu `LC_ALL`, `LC_MESSAGES`, dan `LANG`, dengan fallback
 ke `en` (`C`/`POSIX` dan tag yang tidak dikenal juga diarahkan ke `en`). Nama alat
 MCP, skema, dan payload alat JSON yang berhasil tidak terpengaruh; pesan galat

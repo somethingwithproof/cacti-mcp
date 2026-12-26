@@ -138,7 +138,7 @@ arahan akan keluar dengan ralat penggunaan.
 
 ### Penyetempatan
 
-Bantuan CLI dan mesej ralat penyesuai disediakan dalam 45 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) tanpa kebergantungan tambahan. Penyelesaian
+Bantuan CLI dan mesej ralat penyesuai disediakan dalam 48 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) tanpa kebergantungan tambahan. Penyelesaian
 lokal menyemak `--lang`, kemudian `LC_ALL`, `LC_MESSAGES`, dan `LANG`, berbalik
 kepada `en` (`C`/`POSIX` dan tag yang tidak diketahui juga diselesaikan kepada `en`). Nama alat MCP,
 skema, dan muatan JSON alat yang berjaya tidak terjejas; mesej ralat penyesuai

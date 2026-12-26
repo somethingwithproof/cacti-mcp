@@ -93,7 +93,7 @@ uv run --locked cacti-mcp
 
 ### 在地化
 
-CLI 說明與配接器錯誤訊息內建支援 45 種語系（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`），無須額外相依套件。語系解析順序為檢查 `--lang`，接著是 `LC_ALL`、`LC_MESSAGES` 與 `LANG`，最後備援至 `en`（`C`/`POSIX` 與未知標籤亦解析為 `en`）。MCP 工具名稱、結構描述與成功的 JSON 工具酬載不受影響；當回傳 `is_error=True` 時，配接器錯誤訊息會依作用中的語系顯示。
+CLI 說明與配接器錯誤訊息內建支援 48 種語系（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`、`bs`、`hr`、`sr`），無須額外相依套件。語系解析順序為檢查 `--lang`，接著是 `LC_ALL`、`LC_MESSAGES` 與 `LANG`，最後備援至 `en`（`C`/`POSIX` 與未知標籤亦解析為 `en`）。MCP 工具名稱、結構描述與成功的 JSON 工具酬載不受影響；當回傳 `is_error=True` 時，配接器錯誤訊息會依作用中的語系顯示。
 
 處理程序會在 stdin 等待 MCP 訊息，通常由 MCP 用戶端啟動。針對接受常見 `mcpServers` 設定格式的用戶端：
 

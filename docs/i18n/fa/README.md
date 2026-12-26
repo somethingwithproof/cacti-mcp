@@ -121,7 +121,7 @@ uv run --locked cacti-mcp
 
 ### بومی‌سازی
 
-راهنمای خط فرمان و پیام‌های خطای آداپتور در ۴۵ زبان و منطقه (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) بدون هیچ وابستگی اضافه‌ای ارائه می‌شوند.
+راهنمای خط فرمان و پیام‌های خطای آداپتور در ۴۸ زبان و منطقه (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) بدون هیچ وابستگی اضافه‌ای ارائه می‌شوند.
 تشخیص زبان ابتدا `--lang` و سپس `LC_ALL`، `LC_MESSAGES` و `LANG` را بررسی می‌کند و در نهایت
 به `en` بازمی‌گردد (`C`/`POSIX` و برچسب‌های ناشناخته نیز به `en` نگاشت می‌شوند). نام ابزارهای MCP،
 طرح‌واره‌ها و خروجی‌های JSON موفق تغییر نمی‌کنند؛ پیام‌های خطای آداپتور که با `is_error=True`

@@ -137,7 +137,7 @@ iwu ahụ na-apụ na njehie ojiji.
 
 ### Nhazi asụsụ mpaghara
 
-Enyemaka CLI na ozi njehie ngwa njikọ na-abịa n'asụsụ mpaghara 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) na-enweghị ihe ndabere ọzọ ọ bụla. Mkpebi asụsụ mpaghara
+Enyemaka CLI na ozi njehie ngwa njikọ na-abịa n'asụsụ mpaghara 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) na-enweghị ihe ndabere ọzọ ọ bụla. Mkpebi asụsụ mpaghara
 na-enyocha `--lang`, wee `LC_ALL`, `LC_MESSAGES`, na `LANG`, wee laghachi
 na `en` (`C`/`POSIX` na mkpado a na-amaghị na-alaghachikwa na `en`). Aha ngwaọrụ MCP,
 schema, na ibu data JSON ngwaọrụ gara nke ọma anaghị agbanwe; ozi njehie ngwa njikọ

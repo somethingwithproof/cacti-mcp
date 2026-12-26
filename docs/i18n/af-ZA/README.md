@@ -138,7 +138,7 @@ sluit die opdrag af met 'n gebruiksfout.
 
 ### Lokalisering
 
-CLI-hulp en adapterfoutboodskappe word in 45 lokale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) verskeep met geen bykomende afhanklikhede nie. Lokaaloplossing
+CLI-hulp en adapterfoutboodskappe word in 48 lokale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) verskeep met geen bykomende afhanklikhede nie. Lokaaloplossing
 kontroleer `--lang`, dan `LC_ALL`, `LC_MESSAGES`, en `LANG`, en val
 terug na `en` (`C`/`POSIX` en onbekende etikette los ook op na `en`). MCP-nutsmiddelname,
 skemas en suksesvolle JSON-nutsmiddelvragte word nie geraak nie; adapterfoutboodskappe

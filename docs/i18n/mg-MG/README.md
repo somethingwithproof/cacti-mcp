@@ -137,7 +137,7 @@ dia mivoaka miaraka amin'ny hadisoana fampiasana ny baiko.
 
 ### Fiteny sy faritra
 
-Ny fanampiana CLI sy ny hafatra hadisoan'ny adaptatera dia misy amin'ny fiteny sy faritra 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) tsy misy fiankinan-doha fanampiny. Ny famaritana ny fiteny
+Ny fanampiana CLI sy ny hafatra hadisoan'ny adaptatera dia misy amin'ny fiteny sy faritra 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) tsy misy fiankinan-doha fanampiny. Ny famaritana ny fiteny
 dia manamarina ny `--lang`, avy eo `LC_ALL`, `LC_MESSAGES`, ary `LANG`, ary miverina
 amin'ny `en` (`C`/`POSIX` sy ireo marika tsy fantatra dia miverina amin'ny `en` ihany koa). Ny anaran'ny fitaovana MCP,
 ny rafitra, ary ny angona JSON mahomby avy amin'ny fitaovana dia tsy miova; ny hafatra hadisoan'ny adaptatera

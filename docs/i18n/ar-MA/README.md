@@ -137,7 +137,7 @@ uv run --locked cacti-mcp
 
 ### التوطين واللغات
 
-مساعدة سطر الأوامر ورسائل الأخطاء ديال الـ adapter كيجيو بـ 45 لغة محلية (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) بلا حتى شي اعتماديات إضافية. اختيار اللغة
+مساعدة سطر الأوامر ورسائل الأخطاء ديال الـ adapter كيجيو بـ 48 لغة محلية (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) بلا حتى شي اعتماديات إضافية. اختيار اللغة
 كيقلب أولاً فـ `--lang`، من بعد فـ `LC_ALL`، و`LC_MESSAGES`، و`LANG`، وكيرجع
 لـ `en` إلا ما لقاش (`C`/`POSIX` والوسوم اللي ما معروفاش حتى هما كيرجعو لـ `en`). سميات أدوات MCP،
 والـ schemas، وحمولات JSON الناجحة ديال الأدوات ما كيتبدلوش؛ رسائل الأخطاء ديال الـ adapter

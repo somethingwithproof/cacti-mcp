@@ -138,7 +138,7 @@ magsasara ang command na may usage error.
 
 ### Localization
 
-Ang tulong ng CLI at mga mensahe ng error ng adapter ay may kasamang 45 locale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) nang walang karagdagang dependency. Sinusuri ng pagresolba ng locale
+Ang tulong ng CLI at mga mensahe ng error ng adapter ay may kasamang 48 locale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) nang walang karagdagang dependency. Sinusuri ng pagresolba ng locale
 ang `--lang`, pagkatapos ay ang `LC_ALL`, `LC_MESSAGES`, at `LANG`, at bumabalik
 sa `en` kung wala (ang `C`/`POSIX` at mga hindi kilalang tag ay nagre-resolve din sa `en`). Hindi apektado ang mga pangalan ng MCP tool,
 mga schema, at mga matagumpay na JSON tool payload; ang mga mensahe ng error ng adapter

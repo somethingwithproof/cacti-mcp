@@ -134,7 +134,7 @@ uv run --locked cacti-mcp
 
 ### לוקליזציה
 
-עזרת ה-CLI והודעות השגיאה של המתאם מסופקות ב-45 לוקאלים (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) ללא תלויות נוספות.
+עזרת ה-CLI והודעות השגיאה של המתאם מסופקות ב-48 לוקאלים (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) ללא תלויות נוספות.
 זיהוי הלוקאל בודק את `--lang`, לאחר מכן `LC_ALL`, `LC_MESSAGES`, ו-`LANG`, וחוזר
 לברירת המחדל `en` (`C`/`POSIX` ותגים לא מוכרים נפתרים גם הם ל-`en`). שמות כלי ה-MCP,
 הסכמות ומטעני ה-JSON של כלים מוצלחים אינם מושפעים; הודעות שגיאה של המתאם

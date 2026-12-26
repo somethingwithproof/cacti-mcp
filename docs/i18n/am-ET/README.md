@@ -97,7 +97,7 @@ uv run --locked cacti-mcp
 
 ### የቋንቋ አካባቢያዊነት
 
-የCLI እገዛ እና የአዳፕተር ስህተት መልእክቶች ምንም ተጨማሪ ጥገኝነቶች ሳይኖራቸው በ45 ቋንቋዎች (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) ይቀርባሉ። የቋንቋ አመራረጥ መጀመሪያ `--lang`ን፣ ከዚያ `LC_ALL`፣ `LC_MESSAGES` እና `LANG`ን ይፈትሻል፣ ወደ `en` በመመለስ (`C`/`POSIX` እና ያልታወቁ መለያዎችም ወደ `en` ይመለሳሉ)። የMCP መሣሪያ ስሞች፣ ንድፎች እና የተሳኩ የJSON መሣሪያ መረጃዎች አይነኩም፤ በ`is_error=True` የሚመለሱ የአዳፕተር ስህተት መልእክቶች ንቁውን ቋንቋ ይከተላሉ።
+የCLI እገዛ እና የአዳፕተር ስህተት መልእክቶች ምንም ተጨማሪ ጥገኝነቶች ሳይኖራቸው በ48 ቋንቋዎች (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) ይቀርባሉ። የቋንቋ አመራረጥ መጀመሪያ `--lang`ን፣ ከዚያ `LC_ALL`፣ `LC_MESSAGES` እና `LANG`ን ይፈትሻል፣ ወደ `en` በመመለስ (`C`/`POSIX` እና ያልታወቁ መለያዎችም ወደ `en` ይመለሳሉ)። የMCP መሣሪያ ስሞች፣ ንድፎች እና የተሳኩ የJSON መሣሪያ መረጃዎች አይነኩም፤ በ`is_error=True` የሚመለሱ የአዳፕተር ስህተት መልእክቶች ንቁውን ቋንቋ ይከተላሉ።
 
 ሂደቱ በstdin ላይ የMCP መልእክቶችን ይጠብቃል። አንድ የMCP ደንበኛ በተለምዶ ያስጀምረዋል።
 የተለመደውን የ`mcpServers` ውቅር ቅርጸት ለሚቀበሉ ደንበኞች:

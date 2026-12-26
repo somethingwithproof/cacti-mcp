@@ -138,7 +138,7 @@ o comando encerra com um erro de uso.
 
 ### Localização
 
-A ajuda da CLI e as mensagens de erro do adaptador são distribuídas em 45 idiomas (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) sem dependências adicionais. A resolução
+A ajuda da CLI e as mensagens de erro do adaptador são distribuídas em 48 idiomas (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) sem dependências adicionais. A resolução
 de localidade verifica `--lang`, depois `LC_ALL`, `LC_MESSAGES` e `LANG`, recorrendo
 a `en` como padrão (`C`/`POSIX` e tags desconhecidas também resolvem para `en`). Nomes de ferramentas
 MCP, esquemas e payloads JSON bem-sucedidos das ferramentas não são afetados; mensagens de erro do
