@@ -135,7 +135,7 @@ uv run --locked cacti-mcp
 
 ### स्थानिकीकरण
 
-CLI मदत आणि अडॅप्टर त्रुटी संदेश कोणत्याही अतिरिक्त अवलंबित्वाशिवाय 45 लोकेल्स (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) मध्ये उपलब्ध आहेत. लोकेल
+CLI मदत आणि अडॅप्टर त्रुटी संदेश कोणत्याही अतिरिक्त अवलंबित्वाशिवाय 48 लोकेल्स (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) मध्ये उपलब्ध आहेत. लोकेल
 रिझोल्यूशन `--lang`, नंतर `LC_ALL`, `LC_MESSAGES`, आणि `LANG` तपासते आणि शेवटी
 `en` वर परत येते (`C`/`POSIX` आणि अज्ञात टॅग देखील `en` वर सोडवले जातात). MCP टूलची
 नावे, स्कीमा आणि यशस्वी JSON टूल पेलोड प्रभावित होत नाहीत; `is_error=True` सह परत आलेले अडॅप्टर त्रुटी

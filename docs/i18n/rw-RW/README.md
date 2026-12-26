@@ -146,7 +146,7 @@ bw'umurongo w'amabwiriza, naho `--version` ikerekana verisiyo. Hatariho aderesi 
 
 ### Gushyira mu ndimi
 
-Ubufasha ku murongo w'amabwiriza n'ubutumwa bw'amakosa bw'umuhuza biboneka mu ndimi 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) nta yindi mishinga y'inyongera ikenewe. Ihitamo
+Ubufasha ku murongo w'amabwiriza n'ubutumwa bw'amakosa bw'umuhuza biboneka mu ndimi 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) nta yindi mishinga y'inyongera ikenewe. Ihitamo
 ry'ururimi risuzuma `--lang`, hagakurikiraho `LC_ALL`, `LC_MESSAGES`, na `LANG`, hanyuma
 rigasubira kuri `en` (`C`/`POSIX` n'ibirango bitazwi na byo bisubira kuri `en`). Amazina
 y'ibikoresho bya MCP, imiterere y'amakuru (schemas), n'ibisubizo bya JSON byagenze neza

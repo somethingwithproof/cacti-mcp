@@ -22,7 +22,7 @@
 </details>
 
 Cacti MCP is a Python adapter that exposes the abilities of the
-[Cacti MCP plugin](https://github.com/somethingwithproof/plugin_mcp) as MCP
+[Cacti MCP plugin](https://github.com/Cacti/plugin_mcp) as MCP
 tools over stdio. The plugin already serves MCP over HTTP directly, so use
 that when your client can connect to a remote server. This adapter is for
 clients that only speak stdio. It uses the official Python MCP SDK and
@@ -30,9 +30,9 @@ translates tool calls into the plugin's HTTPS API (abilities contract v2, served
 under `/v1/` paths, bearer token only).
 Cacti owns authentication, authorization, validation, and execution.
 
-**Status: in development, before 1.0.** Version 0.1.0 supports read-only device
-inventory and installation versions through the companion
-[Cacti MCP plugin](https://github.com/somethingwithproof/plugin_mcp).
+**Status: in development, before 1.0.** Version 0.1.0 calls the read-only
+abilities of the companion
+[Cacti MCP plugin](https://github.com/Cacti/plugin_mcp).
 There is no tagged release yet. Doctor diagnostics and repairs are future work.
 
 ## What it exposes
@@ -42,6 +42,16 @@ There is no tagged release yet. Doctor diagnostics and repairs are future work.
 | List the devices the token owner may see | `cacti-list-devices` |
 | Read one permitted device | `cacti-get-device` |
 | Read Cacti, plugin, and API versions | `cacti-get-system-info` |
+| List sites | `cacti-list-sites` |
+| List data collectors | `cacti-list-pollers` |
+| List the graph trees the token owner may see | `cacti-list-trees` |
+| List the graphs the token owner may see | `cacti-list-graphs` |
+| List data source metadata for permitted devices | `cacti-list-data-sources` |
+| Read recent Cacti log lines, redacted | `cacti-get-clog` |
+
+Each tool requires a Cacti realm, and an administrator controls which
+abilities are exposed. See the plugin's
+[built-in abilities](https://github.com/Cacti/plugin_mcp#built-in-abilities).
 
 Names, descriptions, and input schemas come from Cacti's permission-filtered
 discovery response. Additional permitted read-only providers can be discovered
@@ -61,7 +71,7 @@ look up one permitted device, or retrieve installation versions when the user
 has the required administrative realm. Names and input schemas come from
 the plugin's discovery response, so the adapter does not duplicate each provider.
 See the plugin's
-[ability registration rules](https://github.com/somethingwithproof/plugin_mcp#write-an-ability-plugin-authors)
+[ability registration rules](https://github.com/Cacti/plugin_mcp#write-an-ability-plugin-authors)
 for the registration model and current limits.
 
 ## Code and test map

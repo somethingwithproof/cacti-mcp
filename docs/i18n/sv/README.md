@@ -138,7 +138,7 @@ avslutas kommandot med ett användningsfel.
 
 ### Lokalisering
 
-CLI-hjälp och adapterns felmeddelanden levereras på 45 språkversioner (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) utan ytterligare beroenden. Språkupplösningen
+CLI-hjälp och adapterns felmeddelanden levereras på 48 språkversioner (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) utan ytterligare beroenden. Språkupplösningen
 kontrollerar `--lang`, sedan `LC_ALL`, `LC_MESSAGES` och `LANG`, och faller
 tillbaka till `en` (`C`/`POSIX` och okända taggar löses också till `en`). Namn på MCP-verktyg,
 scheman och lyckade JSON-svar påverkas inte; adapterns felmeddelanden

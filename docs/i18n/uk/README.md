@@ -137,7 +137,7 @@ uv run --locked cacti-mcp
 
 ### Локалізація
 
-Довідка CLI та повідомлення про помилки адаптера постачаються 45 мовами (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) без жодних додаткових залежностей. Визначення
+Довідка CLI та повідомлення про помилки адаптера постачаються 48 мовами (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) без жодних додаткових залежностей. Визначення
 локалі перевіряє `--lang`, далі `LC_ALL`, `LC_MESSAGES` і `LANG`, із переходом
 до `en` за замовчуванням (`C`/`POSIX` та невідомі теги також зводяться до `en`). Назви інструментів MCP,
 схеми та успішні JSON-відповіді інструментів залишаються незмінними; повідомлення про помилки

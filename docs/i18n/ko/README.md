@@ -92,7 +92,7 @@ uv run --locked cacti-mcp
 
 ### 지역화
 
-CLI 도움말과 어댑터 오류 메시지는 추가 종속성 없이 45개 로캘(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`)로 제공됩니다. 로캘 확인은 `--lang`, `LC_ALL`, `LC_MESSAGES`, `LANG` 순서로 확인하며 기본값은 `en`입니다(`C`/`POSIX` 및 알 수 없는 태그도 `en`으로 확인됨). MCP 도구 이름, 스키마 및 성공적인 JSON 도구 페이로드는 영향을 받지 않으며, `is_error=True`와 함께 반환되는 어댑터 오류 메시지는 활성 로캘을 따릅니다.
+CLI 도움말과 어댑터 오류 메시지는 추가 종속성 없이 48개 로캘(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`)로 제공됩니다. 로캘 확인은 `--lang`, `LC_ALL`, `LC_MESSAGES`, `LANG` 순서로 확인하며 기본값은 `en`입니다(`C`/`POSIX` 및 알 수 없는 태그도 `en`으로 확인됨). MCP 도구 이름, 스키마 및 성공적인 JSON 도구 페이로드는 영향을 받지 않으며, `is_error=True`와 함께 반환되는 어댑터 오류 메시지는 활성 로캘을 따릅니다.
 
 프로세스는 stdin에서 MCP 메시지를 기다립니다. 일반적으로 MCP 클라이언트가 이를 실행합니다. 일반적인 `mcpServers` 구성 형식을 지원하는 클라이언트의 경우:
 

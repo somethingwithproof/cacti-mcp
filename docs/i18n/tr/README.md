@@ -142,8 +142,8 @@ hem de `CACTI_MCP_TOKEN` olmadan komut bir kullanım hatasıyla sonlanır.
 
 ### Yerelleştirme
 
-CLI yardımı ve bağdaştırıcı hata mesajları sıfır ek bağımlılıkla 45 yerel ayarda
-(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) sunulur. Yerel ayar çözümlemesi önce `--lang`, ardından `LC_ALL`, `LC_MESSAGES` ve `LANG` değişkenlerini denetler; hiçbiri yoksa `en` değerine geri döner (`C`/`POSIX` ve bilinmeyen etiketler de `en` olarak çözümlenir). MCP araç adları, şemalar ve başarılı JSON araç yükleri etkilenmez; `is_error=True` ile döndürülen bağdaştırıcı hata mesajları etkin yerel ayarı izler.
+CLI yardımı ve bağdaştırıcı hata mesajları sıfır ek bağımlılıkla 48 yerel ayarda
+(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) sunulur. Yerel ayar çözümlemesi önce `--lang`, ardından `LC_ALL`, `LC_MESSAGES` ve `LANG` değişkenlerini denetler; hiçbiri yoksa `en` değerine geri döner (`C`/`POSIX` ve bilinmeyen etiketler de `en` olarak çözümlenir). MCP araç adları, şemalar ve başarılı JSON araç yükleri etkilenmez; `is_error=True` ile döndürülen bağdaştırıcı hata mesajları etkin yerel ayarı izler.
 
 Süreç, stdin üzerinde MCP mesajlarını bekler. Normalde bunu bir MCP istemcisi başlatır.
 Yaygın `mcpServers` yapılandırma biçimini kabul eden istemciler için:

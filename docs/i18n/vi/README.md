@@ -137,7 +137,7 @@ lệnh sẽ thoát với lỗi sử dụng (usage error).
 
 ### Bản địa hóa
 
-Trợ giúp CLI và các thông báo lỗi của bộ chuyển đổi hỗ trợ 45 ngôn ngữ/vùng (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) mà không cần thêm phụ thuộc nào. Thứ tự
+Trợ giúp CLI và các thông báo lỗi của bộ chuyển đổi hỗ trợ 48 ngôn ngữ/vùng (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) mà không cần thêm phụ thuộc nào. Thứ tự
 ưu tiên phân giải ngôn ngữ kiểm tra `--lang`, sau đó đến `LC_ALL`, `LC_MESSAGES` và `LANG`, rồi dự phòng
 về `en` (`C`/`POSIX` và các thẻ không xác định cũng phân giải về `en`). Tên công cụ MCP,
 schema và payload JSON trả về khi thành công không bị ảnh hưởng; thông báo lỗi của bộ chuyển đổi

@@ -142,8 +142,8 @@ il comando termina con un errore di utilizzo.
 
 ### Localizzazione
 
-La guida della CLI e i messaggi di errore dell'adattatore sono distribuiti in 45
-lingue (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) senza alcuna dipendenza aggiuntiva. La risoluzione della lingua controlla `--lang`, poi `LC_ALL`, `LC_MESSAGES` e `LANG`, ripiegando su `en` (anche `C`/`POSIX` e tag sconosciuti risolvono a `en`). I nomi degli strumenti MCP, gli schemi e i payload JSON delle risposte riuscite restano invariati; i messaggi di errore dell'adattatore restituiti con `is_error=True` seguono la lingua attiva.
+La guida della CLI e i messaggi di errore dell'adattatore sono distribuiti in 48
+lingue (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) senza alcuna dipendenza aggiuntiva. La risoluzione della lingua controlla `--lang`, poi `LC_ALL`, `LC_MESSAGES` e `LANG`, ripiegando su `en` (anche `C`/`POSIX` e tag sconosciuti risolvono a `en`). I nomi degli strumenti MCP, gli schemi e i payload JSON delle risposte riuscite restano invariati; i messaggi di errore dell'adattatore restituiti con `is_error=True` seguono la lingua attiva.
 
 Il processo attende i messaggi MCP su stdin. Di norma viene avviato da un client MCP.
 Per i client che accettano il comune formato di configurazione `mcpServers`:

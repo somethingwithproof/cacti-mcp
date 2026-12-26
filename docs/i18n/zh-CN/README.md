@@ -92,7 +92,7 @@ uv run --locked cacti-mcp
 
 ### 本地化
 
-CLI 帮助和适配器错误消息内置 45 种语言区域支持（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`），无需任何额外依赖。语言区域解析依次检查 `--lang`、`LC_ALL`、`LC_MESSAGES` 和 `LANG`，最后回退到 `en`（`C`/`POSIX` 及未知标签也会解析为 `en`）。MCP 工具名称、schema 和成功的 JSON 工具载荷不受影响；以 `is_error=True` 返回的适配器错误消息会遵循当前激活的语言区域。
+CLI 帮助和适配器错误消息内置 48 种语言区域支持（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`、`bs`、`hr`、`sr`），无需任何额外依赖。语言区域解析依次检查 `--lang`、`LC_ALL`、`LC_MESSAGES` 和 `LANG`，最后回退到 `en`（`C`/`POSIX` 及未知标签也会解析为 `en`）。MCP 工具名称、schema 和成功的 JSON 工具载荷不受影响；以 `is_error=True` 返回的适配器错误消息会遵循当前激活的语言区域。
 
 进程会在 stdin 上等待 MCP 消息，通常由 MCP 客户端启动。对于支持常见 `mcpServers` 配置格式的客户端：
 

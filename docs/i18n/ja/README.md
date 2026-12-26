@@ -92,7 +92,7 @@ uv run --locked cacti-mcp
 
 ### ローカライズ
 
-CLI のヘルプおよびアダプターのエラーメッセージは、追加の依存関係なしで 45 ロケール（`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`）に対応しています。ロケールの解決は `--lang`、次に `LC_ALL`、`LC_MESSAGES`、`LANG` の順に確認し、`en` にフォールバックします（`C`/`POSIX` および未知のタグも `en` に解決されます）。MCP ツール名、スキーマ、成功時の JSON ツールペイロードは影響を受けません。`is_error=True` で返されるアダプターのエラーメッセージは有効なロケールに従います。
+CLI のヘルプおよびアダプターのエラーメッセージは、追加の依存関係なしで 48 ロケール（`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`）に対応しています。ロケールの解決は `--lang`、次に `LC_ALL`、`LC_MESSAGES`、`LANG` の順に確認し、`en` にフォールバックします（`C`/`POSIX` および未知のタグも `en` に解決されます）。MCP ツール名、スキーマ、成功時の JSON ツールペイロードは影響を受けません。`is_error=True` で返されるアダプターのエラーメッセージは有効なロケールに従います。
 
 プロセスは標準入力（stdin）で MCP メッセージを待機します。通常は MCP クライアントが起動します。一般的な `mcpServers` 設定形式を受け付けるクライアントでは次のように設定します:
 

@@ -138,7 +138,7 @@ beendet sich der Befehl mit einem Verwendungsfehler.
 
 ### Lokalisierung
 
-CLI-Hilfe und Adapter-Fehlermeldungen werden in 45 Locales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) ohne zusätzliche Abhängigkeiten ausgeliefert. Die Locale-Auflösung
+CLI-Hilfe und Adapter-Fehlermeldungen werden in 48 Locales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) ohne zusätzliche Abhängigkeiten ausgeliefert. Die Locale-Auflösung
 prüft `--lang`, dann `LC_ALL`, `LC_MESSAGES` und `LANG` und fällt
 auf `en` zurück (`C`/`POSIX` und unbekannte Tags werden ebenfalls zu `en` aufgelöst). Namen von MCP-Tools,
 Schemas und erfolgreiche JSON-Tool-Payloads bleiben unverändert; mit `is_error=True` zurückgegebene

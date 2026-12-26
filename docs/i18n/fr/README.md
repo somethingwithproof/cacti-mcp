@@ -138,7 +138,7 @@ la commande se termine avec une erreur d'utilisation.
 
 ### Localisation
 
-L'aide de la CLI et les messages d'erreur de l'adaptateur sont fournis en 45 locales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) sans aucune dépendance supplémentaire. La résolution
+L'aide de la CLI et les messages d'erreur de l'adaptateur sont fournis en 48 locales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) sans aucune dépendance supplémentaire. La résolution
 de la locale vérifie `--lang`, puis `LC_ALL`, `LC_MESSAGES` et `LANG`, avec un repli
 sur `en` (`C`/`POSIX` et les balises inconnues se résolvent également vers `en`). Les noms d'outils MCP,
 les schémas et les charges utiles JSON des outils réussis ne sont pas affectés ; les messages d'erreur

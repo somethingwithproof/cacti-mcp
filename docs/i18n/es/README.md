@@ -138,7 +138,7 @@ el comando finaliza con un error de uso.
 
 ### Localización
 
-La ayuda de la CLI y los mensajes de error del adaptador se distribuyen en 45 configuraciones regionales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) sin dependencias adicionales. La resolución
+La ayuda de la CLI y los mensajes de error del adaptador se distribuyen en 48 configuraciones regionales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) sin dependencias adicionales. La resolución
 de configuración regional comprueba `--lang`, luego `LC_ALL`, `LC_MESSAGES` y `LANG`, recurriendo
 a `en` (`C`/`POSIX` y las etiquetas desconocidas también se resuelven a `en`). Los nombres de herramientas
 MCP, los esquemas y las cargas útiles JSON exitosas de las herramientas no se ven afectados; los mensajes de error
