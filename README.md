@@ -49,7 +49,7 @@ There is no tagged release yet. Doctor diagnostics and repairs are future work.
 | List data source metadata for permitted devices | `cacti-list-data-sources` |
 | Read recent Cacti log lines, redacted | `cacti-get-clog` |
 
-Each tool needs its own Cacti realm, and an administrator controls which
+Each tool requires a Cacti realm, and an administrator controls which
 abilities are exposed. See the plugin's
 [built-in abilities](https://github.com/Cacti/plugin_mcp#built-in-abilities).
 
